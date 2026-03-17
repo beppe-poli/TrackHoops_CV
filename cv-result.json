@@ -1,0 +1,29 @@
+{
+  "totalShots": 4,
+  "shotsMade": 3,
+  "shootingPercentage": 75.0,
+  "shots": [
+    {
+      "time": "00:04",
+      "result": "made",
+      "frame": 132
+    },
+    {
+      "time": "00:07",
+      "result": "missed",
+      "frame": 224
+    },
+    {
+      "time": "00:10",
+      "result": "made",
+      "frame": 325
+    },
+    {
+      "time": "00:17",
+      "result": "made",
+      "frame": 515
+    }
+  ],
+  "duration": "0m 23s",
+  "videoFile": "Download (4).mp4"
+}

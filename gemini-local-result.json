@@ -1,0 +1,27 @@
+{
+  "totalShots": 4,
+  "shotsMade": 4,
+  "shootingPercentage": 100,
+  "shots": [
+    {
+      "time": "00:03.7",
+      "result": "made",
+      "type": "mid_range"
+    },
+    {
+      "time": "00:07.7",
+      "result": "made",
+      "type": "mid_range"
+    },
+    {
+      "time": "00:10.7",
+      "result": "made",
+      "type": "mid_range"
+    },
+    {
+      "time": "00:15.7",
+      "result": "made",
+      "type": "mid_range"
+    }
+  ]
+}
